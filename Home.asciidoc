@@ -1,2 +1,4 @@
 Welcome to the EventbusDemo wiki!
+
+
 avtivity发送消息，fragment接收消息
